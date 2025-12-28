@@ -1,0 +1,14 @@
+# Webots
+.cache/
+log/
+*.wbo
+*.wbt~
+*.wbproj
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
